@@ -195,18 +195,11 @@ const EMPTY_FORM = {
 
 function MepoLogo({ className = 'w-10 h-10' }) {
   return (
-    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
-      <rect width="64" height="64" rx="16" fill="#C8963E" />
-      <path
-        d="M32 10L15 17.5V30.5C15 41.8 22.2 51.8 32 55C41.8 51.8 49 41.8 49 30.5V17.5L32 10Z"
-        fill="#1B365D"
-        stroke="white"
-        strokeWidth="2.5"
-        strokeLinejoin="round"
-      />
-      <circle cx="32" cy="30" r="8" stroke="#C8963E" strokeWidth="2.5" />
-      <path d="M32 20L34.5 27.5L42 30L34.5 32.5L32 40L29.5 32.5L22 30L29.5 27.5L32 20Z" fill="#FFFFFF" />
-    </svg>
+    <img
+      src="/mepo-connect/logo-mepoci.png"
+      alt="Logo MEPO-CI"
+      className={`${className} object-contain rounded-full bg-white`}
+    />
   );
 }
 
